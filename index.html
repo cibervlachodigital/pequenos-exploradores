@@ -1,0 +1,1033 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pequeños Exploradores | Libro Digital de Animales para Colorear</title>
+
+<meta name="description" content="Descubre Pequeños Exploradores, el libro digital educativo para niños de 3 a 6 años. Aprende y colorea animales mientras desarrollas tu creatividad. ¡Consíguelo por solo $4.99!">
+
+<meta name="keywords" content="libro de animales para colorear, libro infantil digital, animales para colorear niños, libro educativo niños 3 a 6 años, dibujos para colorear">
+
+<meta name="robots" content="index, follow">
+
+<meta property="og:title" content="Pequeños Exploradores - Aprende y colorea los animales">
+<meta property="og:description" content="Una aventura educativa y divertida para los pequeños exploradores.">
+<meta property="og:type" content="product">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --green: #19b978;
+  --darkgreen: #08764c;
+  --yellow: #ffd23f;
+  --orange: #ff793e;
+  --blue: #35b9e8;
+  --pink: #f45b96;
+  --dark: #253c32;
+  --cream: #fff9e9;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  color: var(--dark);
+  line-height: 1.6;
+  background: white;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  width: 90%;
+  max-width: 1120px;
+  margin: auto;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--orange);
+  color: white;
+  padding: 17px 28px;
+  border-radius: 50px;
+  font-weight: 900;
+  font-size: 17px;
+  box-shadow: 0 6px 0 #d85b28;
+  transition: .25s;
+  text-align: center;
+}
+
+.btn:hover {
+  transform: translateY(-4px);
+  background: #ed632d;
+}
+
+.btn-green {
+  background: var(--green);
+  box-shadow: 0 6px 0 var(--darkgreen);
+}
+
+.btn-green:hover {
+  background: #0da66a;
+}
+
+.tag {
+  display: inline-block;
+  background: #fff0b7;
+  color: #8a5c00;
+  padding: 8px 17px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 900;
+  margin-bottom: 18px;
+}
+
+/* HERO */
+
+.hero {
+  background:
+    radial-gradient(circle at 10% 15%, #ffffff 0 3px, transparent 4px),
+    linear-gradient(135deg, #c8f4ff, #e3ffcc 55%, #fff0b5);
+  padding: 65px 0;
+  overflow: hidden;
+}
+
+.hero-content {
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  align-items: center;
+  gap: 45px;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 5vw, 55px);
+  line-height: 1.12;
+  font-weight: 900;
+  color: #124e80;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: #f15e38;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 25px;
+  color: #405d53;
+}
+
+.hero-image {
+  text-align: center;
+  position: relative;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 440px;
+  margin: auto;
+  border: 7px solid white;
+  border-radius: 24px;
+  box-shadow: 0 16px 35px #174d3750;
+  transform: rotate(1deg);
+}
+
+.hero-age {
+  display: inline-block;
+  background: #a52ec0;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-weight: 900;
+  margin-top: 20px;
+}
+
+.trust {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+  font-size: 13px;
+  font-weight: 900;
+  color: #365a46;
+}
+
+/* SECTIONS */
+
+section {
+  padding: 75px 0;
+}
+
+.section-title {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 45px;
+}
+
+.section-title h2 {
+  font-size: clamp(29px, 4vw, 40px);
+  line-height: 1.2;
+  color: #146744;
+  font-weight: 900;
+  margin-bottom: 13px;
+}
+
+.section-title p {
+  color: #718078;
+  font-size: 17px;
+}
+
+/* INTRO */
+
+.intro {
+  background: white;
+}
+
+.intro-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.intro-card {
+  padding: 28px;
+  border-radius: 22px;
+  text-align: center;
+  background: #fff3c9;
+}
+
+.intro-card:nth-child(2) {
+  background: #e2f7ff;
+}
+
+.intro-card:nth-child(3) {
+  background: #ffe5ed;
+}
+
+.emoji {
+  font-size: 45px;
+  margin-bottom: 12px;
+}
+
+.intro-card h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+  color: #23513d;
+}
+
+.intro-card p {
+  color: #68766e;
+  font-size: 14px;
+}
+
+/* BOOK */
+
+.book {
+  background: #e9f9eb;
+}
+
+.book-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
+}
+
+.book-image img {
+  width: 100%;
+  max-width: 420px;
+  margin: auto;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px #0002;
+}
+
+.book-info h2 {
+  font-size: 37px;
+  line-height: 1.2;
+  color: #126440;
+  margin-bottom: 20px;
+  font-weight: 900;
+}
+
+.book-info p {
+  color: #637269;
+  margin-bottom: 18px;
+}
+
+.check-list {
+  list-style: none;
+  margin-bottom: 25px;
+}
+
+.check-list li {
+  padding: 9px 0;
+  font-weight: 800;
+  color: #425d4c;
+}
+
+.check-list li::before {
+  content: "✓";
+  color: #12ae68;
+  font-weight: 900;
+  margin-right: 10px;
+}
+
+/* BENEFITS */
+
+.benefits {
+  background: white;
+}
+
+.benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.benefit-card {
+  text-align: center;
+  padding: 28px 20px;
+  border: 2px solid #eff3ed;
+  border-radius: 22px;
+  transition: .25s;
+}
+
+.benefit-card:hover {
+  transform: translateY(-5px);
+  border-color: #a2e5c0;
+}
+
+.benefit-card h3 {
+  color: #176144;
+  margin-bottom: 8px;
+}
+
+.benefit-card p {
+  font-size: 14px;
+  color: #758078;
+}
+
+/* ANIMALS */
+
+.animals {
+  background: #fff4d7;
+}
+
+.animal-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 15px;
+}
+
+.animal {
+  background: white;
+  padding: 22px 10px;
+  text-align: center;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px #0000000b;
+}
+
+.animal span {
+  font-size: 42px;
+}
+
+.animal h3 {
+  font-size: 15px;
+  color: #396049;
+  margin-top: 8px;
+}
+
+/* AGE */
+
+.age {
+  background: #eaf7ff;
+  text-align: center;
+}
+
+.age-box {
+  max-width: 800px;
+  margin: auto;
+}
+
+.age-number {
+  display: inline-block;
+  background: #9b36c1;
+  color: white;
+  padding: 15px 30px;
+  border-radius: 50px;
+  font-size: 26px;
+  font-weight: 900;
+  margin-bottom: 20px;
+}
+
+.age h2 {
+  color: #17648a;
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.age p {
+  color: #647b88;
+  font-size: 17px;
+}
+
+/* HOW */
+
+.how {
+  background: white;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.step {
+  text-align: center;
+  padding: 22px 14px;
+}
+
+.step-number {
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  background: var(--blue);
+  color: white;
+  border-radius: 50%;
+  font-size: 24px;
+  font-weight: 900;
+  margin: 0 auto 15px;
+}
+
+.step h3 {
+  color: #24617b;
+  margin-bottom: 8px;
+}
+
+.step p {
+  color: #75838b;
+  font-size: 14px;
+}
+
+/* OFFER */
+
+.offer {
+  background: linear-gradient(135deg, #08794f, #1fc484);
+  color: white;
+  text-align: center;
+}
+
+.offer h2 {
+  font-size: clamp(30px, 4vw, 43px);
+  margin-bottom: 12px;
+  font-weight: 900;
+}
+
+.offer > .container > p {
+  font-size: 17px;
+  color: #e0fff0;
+  margin-bottom: 30px;
+}
+
+.offer-box {
+  background: white;
+  color: var(--dark);
+  max-width: 540px;
+  margin: auto;
+  padding: 35px;
+  border-radius: 25px;
+  box-shadow: 0 15px 40px #064c3240;
+}
+
+.offer-box h3 {
+  color: #176144;
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.price {
+  font-size: 53px;
+  font-weight: 900;
+  color: #f1763e;
+  margin: 12px 0;
+  line-height: 1.2;
+}
+
+.offer-box p {
+  color: #758078;
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+.offer-box .btn {
+  width: 100%;
+  margin: 18px 0;
+}
+
+.secure {
+  font-size: 12px !important;
+}
+
+/* FAQ */
+
+.faq {
+  background: #fff;
+}
+
+.faq-list {
+  max-width: 780px;
+  margin: auto;
+}
+
+details {
+  border-bottom: 1px solid #e9eee9;
+  padding: 20px 5px;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: 900;
+  color: #176144;
+  font-size: 17px;
+}
+
+details p {
+  padding-top: 13px;
+  color: #748078;
+  font-size: 15px;
+}
+
+/* FINAL CTA */
+
+.final-cta {
+  background: linear-gradient(135deg, #fff0c0, #ffe2e9);
+  text-align: center;
+}
+
+.final-cta h2 {
+  color: #bd6330;
+  font-size: clamp(29px, 4vw, 40px);
+  margin-bottom: 15px;
+}
+
+.final-cta p {
+  color: #756b5d;
+  margin-bottom: 25px;
+}
+
+/* FOOTER */
+
+footer {
+  background: #173f31;
+  color: #d9eee3;
+  padding: 30px 0;
+  text-align: center;
+  font-size: 13px;
+}
+
+footer p {
+  margin: 5px 0;
+}
+
+/* MOBILE */
+
+@media(max-width: 768px) {
+
+  .hero-content,
+  .book-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero {
+    padding: 45px 0;
+  }
+
+  .hero-image {
+    order: -1;
+  }
+
+  .hero-image img {
+    max-width: 340px;
+  }
+
+  .trust {
+    justify-content: center;
+  }
+
+  .intro-grid,
+  .benefit-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .animal-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  section {
+    padding: 55px 0;
+  }
+
+  .book-info h2 {
+    font-size: 30px;
+  }
+
+  .check-list {
+    text-align: left;
+  }
+
+  .offer-box {
+    padding: 27px 20px;
+  }
+}
+
+@media(max-width: 400px) {
+  .steps {
+    grid-template-columns: 1fr;
+  }
+
+  .btn {
+    font-size: 15px;
+    padding: 15px 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<header class="hero">
+<div class="container hero-content">
+
+<div>
+<span class="tag">🌈 ¡APRENDE, COLOREA Y DIVIÉRTETE!</span>
+
+<h1>
+¡Pequeños Exploradores:
+<span>un mundo de animales por descubrir!</span>
+</h1>
+
+<p>
+Una aventura educativa y llena de color donde los pequeños podrán descubrir el increíble mundo animal mientras desarrollan su creatividad y disfrutan coloreando.
+</p>
+
+<a href="https://pay.hotmart.com/J108697592Y"
+class="btn" target="_blank" rel="noopener">
+🎨 ¡QUIERO MI LIBRO AHORA!
+</a>
+
+<div class="trust">
+<span>🐾 Aprende</span>
+<span>🎨 Colorea</span>
+<span>💚 Diviértete</span>
+</div>
+</div>
+
+<div class="hero-image">
+
+<img
+src="URL_PUBLICA_DE_LA_PORTADA"
+alt="Pequeños Exploradores, libro educativo digital para aprender y colorear animales, recomendado para niños de 3 a 6 años">
+
+<div class="hero-age">
+👧🧒 ¡Para niños de 3 a 6 años!
+</div>
+
+</div>
+
+</div>
+</header>
+
+<!-- INTRODUCCIÓN -->
+<section class="intro">
+<div class="container">
+
+<div class="section-title">
+<h2>¡Una aventura educativa para los pequeños de la casa!</h2>
+
+<p>
+¿Te gustaría que tus hijos descubrieran el maravilloso mundo de los animales mientras disfrutan de una actividad creativa y entretenida?
+</p>
+</div>
+
+<div class="intro-grid">
+
+<div class="intro-card">
+<div class="emoji">🐘</div>
+<h3>Descubre animales</h3>
+<p>Acércate al fascinante mundo animal a través de ilustraciones infantiles.</p>
+</div>
+
+<div class="intro-card">
+<div class="emoji">🎨</div>
+<h3>Aprende coloreando</h3>
+<p>Deja que los pequeños experimenten con colores y den vida a cada ilustración.</p>
+</div>
+
+<div class="intro-card">
+<div class="emoji">🌟</div>
+<h3>¡Diviértete!</h3>
+<p>Convierte cada momento de coloreado en una experiencia llena de imaginación.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- PRESENTACIÓN DEL LIBRO -->
+<section class="book">
+<div class="container book-grid">
+
+<div class="book-image">
+<img
+src="URL_PUBLICA_DE_LA_PORTADA"
+alt="Portada original del libro Pequeños Exploradores: Aprende y colorea los animales">
+</div>
+
+<div class="book-info">
+
+<span class="tag">🐾 CONOCE TU NUEVO LIBRO</span>
+
+<h2>¡Conoce a los animales y dales vida con tus colores favoritos!</h2>
+
+<p>
+<strong>Pequeños Exploradores</strong> es un libro educativo infantil pensado para que los niños disfruten descubriendo el increíble mundo animal a través de la actividad de colorear.
+</p>
+
+<p>
+Una propuesta divertida para despertar la curiosidad, estimular la imaginación y compartir momentos especiales en familia.
+</p>
+
+<ul class="check-list">
+<li>Libro educativo de animales.</li>
+<li>Ilustraciones infantiles para colorear.</li>
+<li>Recomendado para niños de 3 a 6 años.</li>
+<li>Una actividad creativa y entretenida.</li>
+<li>Formato digital.</li>
+</ul>
+
+<a href="https://pay.hotmart.com/J108697592Y"
+class="btn btn-green" target="_blank" rel="noopener">
+¡DESCUBRIR EL LIBRO!
+</a>
+
+</div>
+</div>
+</section>
+
+<!-- BENEFICIOS -->
+<section class="benefits">
+<div class="container">
+
+<div class="section-title">
+<h2>Mucho más que un simple libro para colorear</h2>
+<p>
+Colorear puede convertirse en una oportunidad para aprender, imaginar y desarrollar nuevas habilidades.
+</p>
+</div>
+
+<div class="benefit-grid">
+
+<div class="benefit-card">
+<div class="emoji">🧠</div>
+<h3>Estimula la imaginación</h3>
+<p>Los niños pueden crear sus propias historias y mundos llenos de color.</p>
+</div>
+
+<div class="benefit-card">
+<div class="emoji">✏️</div>
+<h3>Practica la motricidad fina</h3>
+<p>Colorear permite practicar los movimientos y el control de las manos.</p>
+</div>
+
+<div class="benefit-card">
+<div class="emoji">🌈</div>
+<h3>Explora los colores</h3>
+<p>Una oportunidad para experimentar con diferentes tonalidades y combinaciones.</p>
+</div>
+
+<div class="benefit-card">
+<div class="emoji">🐒</div>
+<h3>Despierta la curiosidad</h3>
+<p>Los animales pueden despertar el interés por descubrir la naturaleza.</p>
+</div>
+
+<div class="benefit-card">
+<div class="emoji">🎯</div>
+<h3>Practica la concentración</h3>
+<p>Una actividad que invita a prestar atención a cada ilustración.</p>
+</div>
+
+<div class="benefit-card">
+<div class="emoji">👨‍👩‍👧</div>
+<h3>Comparte en familia</h3>
+<p>Disfruta de momentos creativos acompañando a los pequeños artistas.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- ANIMALES -->
+<section class="animals">
+<div class="container">
+
+<div class="section-title">
+<h2>¡El maravilloso mundo animal te espera!</h2>
+<p>
+Prepárate para una aventura llena de simpáticos personajes y mucha imaginación.
+</p>
+</div>
+
+<div class="animal-grid">
+
+<div class="animal">
+<span>🦁</span>
+<h3>León</h3>
+</div>
+
+<div class="animal">
+<span>🐘</span>
+<h3>Elefante</h3>
+</div>
+
+<div class="animal">
+<span>🦒</span>
+<h3>Jirafa</h3>
+</div>
+
+<div class="animal">
+<span>🦓</span>
+<h3>Cebra</h3>
+</div>
+
+<div class="animal">
+<span>🐵</span>
+<h3>Mono</h3>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- EDAD -->
+<section class="age">
+<div class="container age-box">
+
+<div class="age-number">
+👧🧒 De 3 a 6 años
+</div>
+
+<h2>¡Diseñado para pequeños exploradores!</h2>
+
+<p>
+Una propuesta infantil para que los niños de 3 a 6 años disfruten de una actividad educativa y creativa mientras descubren el fascinante mundo de los animales.
+</p>
+
+</div>
+</section>
+
+<!-- CÓMO FUNCIONA -->
+<section class="how">
+<div class="container">
+
+<div class="section-title">
+<h2>¡Comienza tu aventura en pocos pasos!</h2>
+<p>
+Conseguir el libro es muy sencillo.
+</p>
+</div>
+
+<div class="steps">
+
+<div class="step">
+<div class="step-number">1</div>
+<h3>Compra</h3>
+<p>Haz clic en el botón de compra y completa tu pedido.</p>
+</div>
+
+<div class="step">
+<div class="step-number">2</div>
+<h3>Recibe</h3>
+<p>Sigue las instrucciones de Hotmart para acceder a tu producto digital.</p>
+</div>
+
+<div class="step">
+<div class="step-number">3</div>
+<h3>Prepara</h3>
+<p>Descarga el material y prepara las páginas para colorear.</p>
+</div>
+
+<div class="step">
+<div class="step-number">4</div>
+<h3>¡Disfruta!</h3>
+<p>Busca los lápices de colores y comienza la aventura.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- OFERTA -->
+<section class="offer">
+<div class="container">
+
+<h2>🐾 ¡La aventura de aprender y colorear comienza aquí!</h2>
+
+<p>
+Un libro educativo para llenar los momentos de tus pequeños de creatividad y diversión.
+</p>
+
+<div class="offer-box">
+
+<span class="tag">🌟 PRECIO ESPECIAL</span>
+
+<h3>Pequeños Exploradores</h3>
+
+<p>Aprende y colorea los animales</p>
+
+<div class="price">$4.99 USD</div>
+
+<p>📚 Libro educativo digital</p>
+<p>🎨 Actividad de coloreado</p>
+<p>🐘 Mundo animal</p>
+<p>👧🧒 Recomendado de 3 a 6 años</p>
+
+<a href="https://pay.hotmart.com/J108697592Y"
+class="btn btn-green" target="_blank" rel="noopener">
+🛒 ¡COMPRAR POR $4.99!
+</a>
+
+<p class="secure">
+🔒 Compra segura a través de Hotmart.
+</p>
+
+</div>
+
+</div>
+</section>
+
+<!-- PREGUNTAS FRECUENTES -->
+<section class="faq">
+<div class="container">
+
+<div class="section-title">
+<h2>Preguntas frecuentes</h2>
+<p>
+Todo lo que necesitas saber antes de adquirir el libro.
+</p>
+</div>
+
+<div class="faq-list">
+
+<details>
+<summary>¿Para qué edad está recomendado?</summary>
+<p>
+Pequeños Exploradores está recomendado para niños de 3 a 6 años.
+</p>
+</details>
+
+<details>
+<summary>¿Qué encontraré en este libro?</summary>
+<p>
+Encontrarás un libro educativo infantil enfocado en descubrir y colorear animales.
+</p>
+</details>
+
+<details>
+<summary>¿Es un libro físico?</summary>
+<p>
+No. Es un producto digital que podrás descargar siguiendo las instrucciones de acceso de Hotmart.
+</p>
+</details>
+
+<details>
+<summary>¿Puedo imprimir el libro?</summary>
+<p>
+Sí. Podrás imprimir el material digital para que los pequeños disfruten de sus actividades de coloreado.
+</p>
+</details>
+
+<details>
+<summary>¿Cuánto cuesta?</summary>
+<p>
+El precio del libro digital es de $4.99 dólares estadounidenses.
+</p>
+</details>
+
+<details>
+<summary>¿Cómo puedo comprarlo?</summary>
+<p>
+Solo tienes que hacer clic en cualquiera de los botones de compra de esta página. Serás dirigido a Hotmart para completar tu pedido.
+</p>
+</details>
+
+</div>
+</div>
+</section>
+
+<!-- LLAMADA FINAL -->
+<section class="final-cta">
+<div class="container">
+
+<h2>🌈 ¡Pequeños artistas, grandes exploradores!</h2>
+
+<p>
+Regala a tus pequeños una experiencia llena de animales, colores, aprendizaje y diversión.
+</p>
+
+<a href="https://pay.hotmart.com/J108697592Y"
+class="btn" target="_blank" rel="noopener">
+🐾 ¡QUIERO PEQUEÑOS EXPLORADORES!
+</a>
+
+<p style="margin-top:20px;font-weight:900;color:#b9652c;">
+¡Todo esto por solo $4.99 USD!
+</p>
+
+</div>
+</section>
+
+<!-- PIE DE PÁGINA -->
+<footer>
+<div class="container">
+
+<p><strong>Pequeños Exploradores</strong></p>
+
+<p>Aprende, colorea y descubre el maravilloso mundo animal.</p>
+
+<p>© 2026. Todos los derechos reservados.</p>
+
+</div>
+</footer>
+
+</body>
+</html>
